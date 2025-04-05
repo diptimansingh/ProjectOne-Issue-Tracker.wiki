@@ -1,0 +1,1 @@
+Regarding registration of campus courses we need add campus courses so that ye can do registration its on semester pattern
